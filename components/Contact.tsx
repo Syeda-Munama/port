@@ -6,7 +6,7 @@ export default function Contact() {
       <div className="container-px mx-auto max-w-6xl py-28 text-center">
         <p className="section-label mb-4">Let's talk</p>
         <h2 className="font-display text-h2 font-semibold text-ink">
-          Open to internships and collaborations.
+          Open to opportunities and collaborations.
         </h2>
         <p className="mx-auto mt-5 max-w-lg text-base text-muted">
           I'm always happy to connect over an idea, an opportunity, or just to

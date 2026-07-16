@@ -9,10 +9,6 @@ export default function Projects() {
         <h2 className="font-display text-h2 font-semibold text-ink max-w-2xl">
           Things I've built.
         </h2>
-        <p className="mt-4 max-w-lg text-sm text-muted">
-          Placeholder cards below — swap these for your real projects in{" "}
-          <code className="font-mono text-accent">lib/data.ts</code>.
-        </p>
       </Reveal>
 
       <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2">
